@@ -8,6 +8,12 @@
 
 Building agents that do real work, from a phone.
 
+[![Website](https://img.shields.io/badge/vastraalabs.online-000000?style=for-the-badge&logo=vercel&logoColor=white)](https://vastraalabs.online)
+[![X](https://img.shields.io/badge/@Not__Kaiser-000000?style=for-the-badge&logo=x&logoColor=white)](https://x.com/Not_Kaiser)
+[![YouTube](https://img.shields.io/badge/@vastralabs-FF0000?style=for-the-badge&logo=youtube&logoColor=white)](https://youtube.com/@vastralabs)
+[![Instagram](https://img.shields.io/badge/@vastraalabs.ai-E4405F?style=for-the-badge&logo=instagram&logoColor=white)](https://instagram.com/vastraalabs.ai)
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/amardeep-kumar-1038a6346)
+
 </div>
 
 ---
@@ -20,14 +26,22 @@ Building agents that do real work, from a phone.
 
 ### Stack
 
-Kotlin · Rust · Python · TypeScript · Android · AI agents
+![Kotlin](https://img.shields.io/badge/Kotlin-7F52FF?style=flat-square&logo=kotlin&logoColor=white)
+![Rust](https://img.shields.io/badge/Rust-000000?style=flat-square&logo=rust&logoColor=white)
+![Python](https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white)
+![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=flat-square&logo=typescript&logoColor=white)
+![Android](https://img.shields.io/badge/Android-3DDC84?style=flat-square&logo=android&logoColor=white)
 
-### Find me
+### GitHub
 
-- Website: [vastraalabs.online](https://vastraalabs.online)
-- X: [@Not_Kaiser](https://x.com/Not_Kaiser)
-- YouTube: [@vastralabs](https://youtube.com/@vastralabs)
-- Instagram: [@vastraalabs.ai](https://instagram.com/vastraalabs.ai)
+<div align="center">
+
+![Stats](https://github-readme-stats.vercel.app/api?username=Kaiser0733&show_icons=true&theme=tokyonight&hide_border=true&bg_color=0d1117)
+![Top languages](https://github-readme-stats.vercel.app/api/top-langs/?username=Kaiser0733&layout=compact&theme=tokyonight&hide_border=true&bg_color=0d1117)
+
+![Streak](https://streak-stats.demolab.com?user=Kaiser0733&theme=tokyonight&hide_border=true&background=0d1117)
+
+</div>
 
 <div align="center">
 

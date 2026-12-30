@@ -36,8 +36,8 @@ Building agents that do real work, from a phone.
 
 <div align="center">
 
-![Stats](https://github-readme-stats.vercel.app/api?username=Kaiser0733&show_icons=true&theme=tokyonight&hide_border=true&bg_color=0d1117)
-![Top languages](https://github-readme-stats.vercel.app/api/top-langs/?username=Kaiser0733&layout=compact&theme=tokyonight&hide_border=true&bg_color=0d1117)
+![Stats](https://github-stats-extended.vercel.app/api?username=Kaiser0733&show_icons=true&theme=tokyonight&hide_border=true&bg_color=0d1117)
+![Top languages](https://github-stats-extended.vercel.app/api/top-langs/?username=Kaiser0733&layout=compact&theme=tokyonight&hide_border=true&bg_color=0d1117)
 
 ![Streak](https://streak-stats.demolab.com?user=Kaiser0733&theme=tokyonight&hide_border=true&background=0d1117)
 
@@ -45,6 +45,6 @@ Building agents that do real work, from a phone.
 
 <div align="center">
 
-*Adapt. Then win.*
+*I build what I need. Then I ship it.*
 
 </div>

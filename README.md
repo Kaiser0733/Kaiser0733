@@ -45,6 +45,6 @@ Building agents that do real work, from a phone.
 
 <div align="center">
 
-*I build what I need. Then I ship it.*
+*You can see it, Mahoraga! You can see my cursed technique!*
 
 </div>
